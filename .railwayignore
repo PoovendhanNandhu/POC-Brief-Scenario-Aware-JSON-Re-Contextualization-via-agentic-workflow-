@@ -1,0 +1,22 @@
+# Railway ignore file
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.env.example
+test_*.py
+*.log
+.DS_Store
+.git/
+.gitignore
+README.md
